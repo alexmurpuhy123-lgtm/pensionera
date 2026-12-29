@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap');
+
+:root {
+  --ink: #1e2925;
+  --muted: #66736b;
+  --cream: #f5f2e9;
+  --green: #28483c;
+  --gold: #c39a5a;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--cream); color: var(--ink); font-family: 'DM Sans', sans-serif; }
+.page { position: relative; overflow: hidden; min-height: 100vh; }
+.glow { position: absolute; border-radius: 50%; filter: blur(2px); pointer-events: none; }
+.glowOne { width: 430px; height: 430px; top: 60px; right: -220px; background: #e4d6b8; opacity: .36; }
+.glowTwo { width: 260px; height: 260px; top: 500px; left: -170px; background: #cbd8ca; opacity: .4; }
+.nav { max-width: 1120px; margin: auto; padding: 28px 7%; display: flex; align-items: center; justify-content: space-between; position: relative; z-index: 1; }
+.brand { display: flex; gap: 10px; align-items: center; color: var(--green); text-decoration: none; letter-spacing: .2em; font-weight: 700; font-size: 13px; }
+.brandMark { color: var(--gold); font-size: 23px; }
+.navNote { color: #7b847b; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; }
+.hero { max-width: 1120px; margin: auto; padding: 95px 7% 120px; position: relative; z-index: 1; }
+.eyebrow, .kicker { display: flex; align-items: center; gap: 13px; color: #9a7847; letter-spacing: .2em; font-size: 10px; font-weight: 700; }
+.eyebrow span { width: 27px; height: 1px; background: var(--gold); }
+h1, h2 { font-family: 'Playfair Display', Georgia, serif; font-weight: 500; letter-spacing: -.035em; }
+h1 { font-size: clamp(62px, 9vw, 112px); line-height: .99; margin: 30px 0 25px; max-width: 800px; }
+h1 em, h2 em { color: #9a7847; font-weight: 500; }
+.lead { max-width: 590px; color: var(--muted); font-size: 17px; line-height: 1.85; }
+.lead strong { color: var(--green); }
+.eventCard { margin-top: 52px; display: flex; gap: 22px; align-items: center; max-width: 620px; padding: 25px 30px; border: 1px solid #d9d2c2; background: rgba(255,255,255,.42); box-shadow: 0 16px 50px rgba(45,55,45,.04); }
+.eventIcon { width: 52px; height: 52px; flex: 0 0 52px; display: grid; place-items: center; border-radius: 50%; color: #fff; background: var(--green); font-size: 26px; }
+.eventLabel { color: #9a7847; font-size: 9px; font-weight: 700; letter-spacing: .2em; }
+.eventCard h2 { font-size: clamp(20px, 3vw, 27px); line-height: 1.3; margin: 9px 0 0; }
+.actions { display: flex; gap: 22px; align-items: center; flex-wrap: wrap; margin-top: 32px; }
+.primaryButton { display: inline-flex; align-items: center; gap: 25px; border: 0; text-decoration: none; cursor: pointer; background: var(--green); color: white; padding: 17px 23px; font: 600 13px 'DM Sans', sans-serif; transition: .2s ease; }
+.primaryButton:hover { background: #1b352b; transform: translateY(-2px); }
+.primaryButton span { color: #d9bb86; font-size: 18px; }
+.smallNote { color: #8b9289; font-size: 11px; }
+.why { background: #e9e8dd; padding: 95px 7% 105px; position: relative; z-index: 1; }
+.why > *, .sectionTop { max-width: 980px; margin-left: auto; margin-right: auto; }
+.sectionTop { display: flex; align-items: center; gap: 20px; }
+.line { height: 1px; background: #c9c8b9; flex: 1; }
+.why h2, .invite h2 { font-size: clamp(36px, 5vw, 58px); line-height: 1.15; margin-top: 28px; margin-bottom: 55px; }
+.features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 38px; }
+.feature { border-top: 1px solid #c9c8b9; padding-top: 20px; }
+.featureNumber { color: #a78655; font-size: 11px; letter-spacing: .15em; }
+.feature h3 { font-family: 'Playfair Display', Georgia, serif; font-size: 23px; font-weight: 500; margin: 22px 0 12px; }
+.feature p { color: #69746b; font-size: 13px; line-height: 1.8; margin: 0; max-width: 270px; }
+.invite { max-width: 850px; margin: 100px auto; padding: 0 7%; text-align: center; position: relative; z-index: 1; }
+.inviteOrnament { color: var(--gold); font-size: 30px; margin-bottom: 20px; }
+.invite .kicker { justify-content: center; }
+.invite h2 { margin: 25px 0 18px; }
+.invite > p { color: var(--muted); line-height: 1.8; max-width: 520px; margin: 0 auto; }
+.detailsGrid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 42px 0 30px; padding: 22px 0; border-top: 1px solid #d8d0bf; border-bottom: 1px solid #d8d0bf; }
+.detailsGrid div { display: flex; flex-direction: column; gap: 9px; }
+.detailsGrid span { color: #a08050; font-size: 9px; letter-spacing: .18em; font-weight: 700; }
+.detailsGrid strong { font-size: 13px; font-weight: 600; }
+.invite .success { margin-top: 15px; color: var(--green); font-size: 13px; }
+.invite .contact { font-size: 11px; margin-top: 25px; color: #858b82; }
+.invite .contact strong { color: var(--green); }
+footer { border-top: 1px solid #ded8ca; padding: 25px 7%; display: flex; align-items: center; gap: 10px; color: #788178; font-size: 10px; letter-spacing: .06em; position: relative; z-index: 1; }
+footer .brandMark { font-size: 18px; }
+.copyright { margin-left: auto; }
+@media (max-width: 650px) {
+  .nav { padding-top: 22px; }
+  .navNote { font-size: 9px; }
+  .hero { padding-top: 70px; padding-bottom: 85px; }
+  .lead { font-size: 15px; }
+  .eventCard { padding: 20px; gap: 15px; }
+  .features { grid-template-columns: 1fr; gap: 28px; }
+  .feature p { max-width: 100%; }
+  .why { padding-top: 75px; padding-bottom: 75px; }
+  .why h2 { margin-bottom: 35px; }
+  .invite { margin: 75px auto; }
+  .detailsGrid { gap: 5px; }
+  .detailsGrid strong { font-size: 11px; }
+  footer { font-size: 8px; }
+}
+.gallery { background: #f0ede3; padding: 90px 7% 100px; position: relative; z-index: 1; }
+.gallery > * { max-width: 980px; margin-left: auto; margin-right: auto; }
+.gallery h2 { font-family: 'Playfair Display', Georgia, serif; font-size: clamp(36px, 5vw, 58px); line-height: 1.15; margin-top: 28px; margin-bottom: 12px; font-weight: 500; letter-spacing: -.035em; }
+.gallery h2 em { color: #9a7847; }
+.galleryIntro { color: var(--muted); font-size: 14px; margin-bottom: 32px; }
+.photoGrid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.photoCard { margin: 0; background: #fffdf7; border: 1px solid #ded8ca; padding: 9px; box-shadow: 0 12px 30px rgba(45,55,45,.06); }
+.photoCard img { width: 100%; height: 210px; object-fit: cover; display: block; background: #ddd8cc; }
+.photoCard figcaption { padding: 12px 6px 5px; font: 500 16px 'Playfair Display', Georgia, serif; color: var(--green); }
+.imageNote { color: #858b82; font-size: 10px; margin-top: 18px; }
+@media (max-width: 800px) { .photoGrid { grid-template-columns: repeat(2, 1fr); } .photoCard img { height: 230px; } }
+@media (max-width: 420px) { .photoGrid { gap: 10px; } .photoCard { padding: 6px; } .photoCard img { height: 165px; } .photoCard figcaption { font-size: 14px; } }
