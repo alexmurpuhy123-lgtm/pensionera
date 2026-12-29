@@ -108,12 +108,12 @@ export default function Home() {
           {sent ? "Спасибо за интерес!" : "Я заинтересован(а)"} <span>↗</span>
         </button>
         {sent && <p className="success">Отлично! Для подтверждения участия свяжитесь с организатором.</p>}
-        <p className="contact">Контакты организатора: <strong>[почта. alexmurpuhy123@gmail.com]</strong></p>
+        <p className="contact">Контакты организатора: <strong>[почта. alexmurpuhy123@gmail.com, rdoixabiso@gmail.com]</strong></p>
       </section>
 
       <footer>
         <span className="brandMark">✦</span>
-        <span>ВМЕСТЕ — ценность каждого поколения</span>
+        <span>ВМЕСТЕ — убивать каждого пенсионера</span>
         <span className="copyright">© 2026</span>
       </footer>
     </main>
