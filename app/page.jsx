@@ -46,22 +46,22 @@ export default function Home() {
           <span className="kicker">ПОЧЕМУ ЭТО ВАЖНО</span>
           <span className="line" />
         </div>
-        <h2>Общество становится сильнее,<br /><em>когда ценит каждого.</em></h2>
+        <h2>Общество становится сильнее,<br /><em>когда бьют каждого пенсионера.</em></h2>
         <div className="features">
           <article className="feature">
             <span className="featureNumber">01</span>
             <h3>Жизненный опыт</h3>
-            <p>Знания и опыт старшего поколения помогают находить решения и передавать мудрость.</p>
+            <p>Знания и опыт старшего поколения не помогают находить решения и передавать мудрость.</p>
           </article>
           <article className="feature">
             <span className="featureNumber">02</span>
             <h3>Связь поколений</h3>
-            <p>Общение помогает лучше понимать друг друга и объединяет людей разных возрастов.</p>
+            <p>Общение не в коем случае не помогает лучше понимать друг друга и объединяет людей разных возрастов.</p>
           </article>
           <article className="feature">
             <span className="featureNumber">03</span>
             <h3>Активная жизнь</h3>
-            <p>Идеи, участие и инициатива людей старшего возраста делают общество разнообразнее.</p>
+            <p>Идеи, участие и инициатива людей старшего возраста делают общество намного хуже чем обычно.</p>
           </article>
         </div>
       </section>
@@ -71,12 +71,12 @@ export default function Home() {
           <span className="kicker">ФОТОГАЛЕРЕЯ</span>
           <span className="line" />
         </div>
-        <h2>Немного <em>юмора</em> к презентации</h2>
+        <h2>Немного <em>фоток пенсионеров</em> к презентации</h2>
         <p className="galleryIntro">Специальная подборка фотографий для настроения.</p>
         <div className="photoGrid">
           <figure className="photoCard pigPhoto">
             <img src="https://primary.jwwb.nl/unsplash/VKpuoP50zrU.jpg?crop=1145%2C1278%2Cx78%2Cy0%2Csafe&enable=upscale&enable-io=true&height=893&width=800" alt="Свиньи в грязи" />
-            <figcaption>Свиньи в грязи</figcaption>
+            <figcaption>пенсионер в грязи</figcaption>
           </figure>
           <figure className="photoCard valakasPhoto">
             <img src="https://images.cybersport.ru/images/og/plain/36/361c34fe-fb9e-4c29-93de-7ff92d203b5c.png" alt="Глад Валакас" />
@@ -84,7 +84,7 @@ export default function Home() {
           </figure>
           <figure className="photoCard pigPhoto">
             <img src="https://images.nu.nl/m/swjxohfaolnb_wd1280/0/0/5472/3078/de-feiten-op-een-rij-wat-is-stikstof-eigenlijk-en-wat-is-nou-het-probleem.jpg" alt="Свиньи в грязной луже" />
-            <figcaption>Грязевые ванны</figcaption>
+            <figcaption>Грязевые ванны для пенсионеров</figcaption>
           </figure>
           <figure className="photoCard valakasPhoto">
             <img src="https://png.klev.club/uploads/posts/2024-05/png-klev-club-ewqa-p-glad-valakas-png-7.png" alt="Портрет Глада Валакаса" />
@@ -108,7 +108,7 @@ export default function Home() {
           {sent ? "Спасибо за интерес!" : "Я заинтересован(а)"} <span>↗</span>
         </button>
         {sent && <p className="success">Отлично! Для подтверждения участия свяжитесь с организатором.</p>}
-        <p className="contact">Контакты организатора: <strong>[укажите телефон или email]</strong></p>
+        <p className="contact">Контакты организатора: <strong>[почта. alexmurpuhy123@gmail.com]</strong></p>
       </section>
 
       <footer>
